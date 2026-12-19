@@ -1,0 +1,13 @@
+package logger
+
+import (
+	"fmt"
+)
+
+func Print(message string) {
+	fmt.Println(message)
+}
+
+func PrintErr(message string, err error) {
+	fmt.Printf("%s: %v\n", message, err)
+}
