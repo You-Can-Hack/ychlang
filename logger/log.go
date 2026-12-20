@@ -9,5 +9,5 @@ func Print(message string) {
 }
 
 func PrintErr(message string, err error) {
-	fmt.Printf("%s: %v\n", message, err)
+	fmt.Printf("[ERROR] %s: %v\n", message, err)
 }
